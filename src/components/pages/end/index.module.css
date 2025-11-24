@@ -1,0 +1,33 @@
+.endContainer {
+  margin-top: 30px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.desktopImage {
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  display: block;
+}
+
+.mobileImage {
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  display: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .desktopImage {
+    display: none;
+  }
+
+  .mobileImage {
+    display: block;
+  }
+}
+

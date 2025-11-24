@@ -1,0 +1,382 @@
+.tabContainer {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #f2f2f0;
+  border-radius: 40px;
+  /* margin-top: 10px; */
+}
+
+.headerBox {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 14px 20px;
+  margin-bottom: 15px;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.headerTitle {
+  color: #094020;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.headerTitle2 {
+  color: #094020;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.tabsBoxWrapper {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 37px 65px;
+  padding-bottom: 0px;
+}
+
+.tabsBox {
+  background-color: #dffca1;
+  border-radius: 16px;
+  padding: 5px 42px;
+  margin-bottom: 15px;
+  display: flex;
+  gap: 0px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.tabsBox::-webkit-scrollbar {
+  display: none;
+}
+
+.tab {
+  min-width: auto;
+  height: auto;
+  border-radius: 12px;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  padding: 7.5px 20px;
+  color: #094020;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "Estedad", system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.tab:hover {
+  transform: translateY(-2px);
+}
+
+.tab.active {
+  width: fit-content;
+  background-color: #ffffff;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  /* margin: 0 4px; */
+}
+
+.tabIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tabLabel {
+  white-space: nowrap;
+}
+
+.contentBox {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 0px 30px;
+  display: flex;
+  gap: 30px;
+  align-items: start;
+  margin-top: 46px;
+}
+
+.contentImage {
+  flex: 0 0 300px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contentImage img {
+  width: 100%;
+  height: auto;
+  /* border-radius: 12px; */
+  transform: translateY(10px);
+  object-fit: cover;
+}
+
+.contentImageWrapper {
+  border-radius: 16px;
+  padding: 2px 10px 0px 10px;
+  /* padding: 10px; */
+  background: linear-gradient(180deg, #f2f2f0 0%, #ffffff 100%);
+}
+
+.playButton {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.playButton:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.playButton svg {
+  width: 100%;
+  height: 100%;
+}
+
+.contentText {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contentTitle {
+  color: #094020;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.titleIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f2f2f0;
+  padding: 6px;
+  border-radius: 12px;
+  border: 2px solid #ededed;
+}
+
+.contentDescription {
+  color: #094020;
+  font-size: 14px;
+  line-height: 28px;
+  margin: 0;
+  text-align: justify;
+}
+
+.contentButton {
+  margin-top: 80px;
+  align-self: flex-start;
+  background-color: #094020;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: "Estedad", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contentButton:hover {
+  background-color: #0a5028;
+  transform: translateY(-2px);
+}
+
+.contentButton:active {
+  transform: translateY(0);
+}
+
+.contentButton svg {
+  flex-shrink: 0;
+}
+
+/* Modal styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modalContent {
+  background-color: #ffffff;
+  border-radius: 16px;
+  width: 1111px;
+  height: 681px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #ededed;
+}
+
+.modalTitle {
+  color: #094020;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.modalTitle .titleIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f2f2f0;
+  padding: 6px;
+  border-radius: 12px;
+  border: 2px solid #ededed;
+  flex-shrink: 0;
+}
+
+.modalTitle .titleIcon img {
+  width: 20px;
+  height: 20px;
+}
+
+.modalCloseButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.modalCloseButton:hover {
+  background-color: #f2f2f0;
+}
+
+.modalImageContainer {
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  flex: 1;
+}
+
+.modalImage {
+  max-width: 100%;
+  max-height: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .tabsBoxWrapper {
+    padding: 10px;
+  }
+  .contentBox {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .contentImage {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+
+  .tabsBox {
+    gap: 0px;
+    padding: 5px 20px;
+    justify-content: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+
+  .tab {
+    min-width: auto;
+    flex-shrink: 0;
+    white-space: nowrap;
+    height: auto;
+  }
+
+  .tabIcon {
+    font-size: 20px;
+  }
+
+  .contentTitle {
+    font-size: 14px;
+  }
+
+  .contentDescription {
+    font-size: 12px;
+  }
+  .contentBox {
+    margin-top: 24px;
+    padding-bottom: 0px;
+  }
+
+  .contentButton {
+    margin-top: 25px;
+  }
+  .tabsBoxWrapper {
+    padding-bottom: 0px;
+  }
+
+  .contentImage{
+    width: 100%;
+  }
+}
+
+

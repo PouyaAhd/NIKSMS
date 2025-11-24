@@ -1,0 +1,162 @@
+.headerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+  padding-top: 78px;
+}
+
+.headerTitle {
+  color: #094020;
+  font-size: 15px;
+}
+
+.menu {
+  position: relative;
+}
+
+.menuToggle {
+  display: none;
+}
+
+.sliderBullet {
+  width: 10px;
+  height: 10px;
+  border: 1px solid #094020;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.menuButton {
+  background-color: #dffca1;
+  padding: 8px;
+  padding-right: 10px;
+  padding-left: 10px;
+  color: #094020;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 4.5px;
+  cursor: pointer;
+  user-select: none;
+  min-width: 137px;
+  justify-content: center;
+}
+
+.menuText {
+  color: #094020;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 20px;
+  height: 14px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background-color: #094020;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.menuToggle:checked ~ .menuButton .hamburger span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.menuToggle:checked ~ .menuButton .hamburger span:nth-child(2) {
+  opacity: 0;
+}
+
+.menuToggle:checked ~ .menuButton .hamburger span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+.menuList {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.menuList li {
+  margin: 0;
+  opacity: 0;
+  transform: translateY(-20px) scale(0.9);
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease, pointer-events 0s;
+ 
+}
+
+
+
+.menuToggle:checked ~ .menuList li {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.menuList li:nth-child(1) {
+  transition-delay: 0.01s;
+}
+
+.menuList li:nth-child(2) {
+  transition-delay: 0.02s;
+}
+
+.menuList li:nth-child(3) {
+  transition-delay: 0.03s;
+}
+
+.menuList li:nth-child(4) {
+  transition-delay: 0.04s;
+}
+
+.menuList li a {
+  display: block;
+  padding: 6px 5px;
+  color: #094020;
+  text-decoration: none;
+  font-size: 14px;
+  background-color: #dffca1;
+  border-radius: 50px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s ease, box-shadow 0.2s ease,
+    transform 0.2s ease, color 0.2s ease;
+  min-width: 137px;
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  justify-content: start;
+  padding-right: 20px;
+  gap: 10px;
+  font-weight: 600;
+}
+
+
+.menuList li a:hover {
+  background-color: #094020;
+  color: #dffca1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.menuList li a:hover .sliderBullet {
+  background-color: #dffca1;
+  border: 1px solid #dffca1;
+}

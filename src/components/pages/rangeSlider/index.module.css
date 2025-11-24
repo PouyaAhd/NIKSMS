@@ -1,0 +1,301 @@
+.rangeSliderContainer {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #F2F2F0;
+  border-radius: 40px;
+  /* margin-top: 10px; */
+}
+
+.headerBox {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  padding: 14px 20px;
+  margin-bottom: 15px;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.headerTitle {
+  color: #094020;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.headerTitle2 {
+  color: #094020;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.sliderBox {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  padding: 40px 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.valueDisplay {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.valueText {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  color: #094020;
+  font-size: 16px;
+}
+
+.valueLabel {
+  font-weight: 400;
+}
+
+.valueNumberContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.valueNumber {
+  font-size: 32px;
+  font-weight: 700;
+  color: #094020;
+  position: relative;
+  z-index: 1;
+}
+
+.shadowCircle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #094020;
+  filter: blur(20px);
+  box-shadow: 
+    0 2px 30px rgba(9, 64, 32, 0.5),
+    0 0 50px rgba(9, 64, 32, 0.4),
+    0 0 70px rgba(9, 64, 32, 0.3),
+    0 0 90px rgba(9, 64, 32, 0.2),
+    0 0 110px rgba(9, 64, 32, 0.15);
+    opacity: 0.5;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+}
+
+.infoIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.sliderWrapper {
+  width: 100%;
+  position: relative;
+  padding: 20px 14px 40px 14px;
+  background-color: #DFFCA1;
+  border-radius: 16px;
+}
+
+.sliderTrackContainer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.sliderTrack {
+  position: relative;
+  width: 100%;
+  height: 2px;
+  background-color: #FFFFFF;
+  border-radius: 6px;
+  cursor: pointer;
+  /* margin-bottom: 10px; */
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.sliderFilled {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  background-color: #094020;
+  border-radius: 6px;
+}
+
+.sliderHandle {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 12px;
+  height: 12px;
+  background-color: #094020;
+  border-radius: 50%;
+  cursor: grab;
+  z-index: 10;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+.sliderHandle:active {
+  cursor: grabbing;
+  transform: translate(-50%, -50%) scale(1.2);
+}
+
+.sliderMarks {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  width: 100%;
+}
+
+.mark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  transform: translateX(-50%);
+}
+
+.markTick {
+  width: 1px;
+  height: 8px;
+  background-color: #094020;
+  opacity: 0.2;
+  margin-bottom: 4px;
+}
+
+.markLabel {
+  color: #093F20;
+  font-size: 12px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .sliderBox {
+    padding: 30px 20px;
+  }
+
+  .valueNumber {
+    font-size: 24px;
+  }
+
+  .sliderBox {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px;
+  }
+  .valueText{
+    flex-direction: column;
+    justify-content: center;
+    gap: 0;
+  }
+
+  .valueNumber{
+    font-size: 80px;
+  }
+
+  .valueLabel{
+    font-size: 24px;
+  }
+  .valueDisplay{
+    width: 100%;
+    justify-content: center;
+  }
+
+  .sliderWrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+    padding: 0px 14px 0px 14px;
+    width: auto;
+    width: 90px;
+    height: 300px;
+  }
+
+
+
+  .sliderTrack {
+    width: 2px;
+    height: 200px;
+    margin-bottom: 0;
+    order: 2;
+  }
+
+  .sliderFilled {
+    width: 100%;
+    height: auto;
+    bottom: 0;
+    top: auto;
+    left: 0;
+  }
+
+  .sliderHandle {
+    left: 50%;
+    top: auto;
+    bottom: 0;
+    transform: translate(-50%, 50%);
+  }
+
+  .sliderHandle:active {
+    transform: translate(-50%, 50%) scale(1.2);
+  }
+
+  .sliderMarks {
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+    justify-content: space-between;
+    width: auto;
+    order: 1;
+    position: relative;
+  }
+
+  .mark {
+    position: absolute;
+    transform: translateY(-50%);
+    left: auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .markTick {
+    width: 8px;
+    height: 1px;
+  }
+
+  .markLabel {
+    font-size: 12px;
+  }
+}
+
